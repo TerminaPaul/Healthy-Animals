@@ -1,15 +1,18 @@
 import json
 import os
+import random
 
 
 class Animal:
     def __init__(self, species: str, name: str, sex: str = "Male" or "Female"):
-        assert str(sex) in ("Male", "Female"), f"sex must be 'Male' or 'Female' not: {str(sex)}"
         animal = Animal.load_animal(species.lower())
         self.__id = id(animal)
         self.__species = animal["species"]
         self.name = str(name)
-        self.__sex = str(sex)
+        if str(sex).lower() not in ("male", "female"):
+            sex = random.choice(["Male", "Female"])
+        self.__sex = str(sex).capitalize()
+        self.color = random.choices(list(animal["color"].keys()), weights=list(animal["color"].values()))
         self.__decease = []
 
     @staticmethod

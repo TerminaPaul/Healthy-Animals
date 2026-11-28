@@ -1,8 +1,23 @@
 {
   "dog": {
-    "species": "Dog"
+    "species": "Dog",
+    "color": {
+      "brown": 30,
+      "green": 70
+    }
   },
   "cat": {
-    "species": "Cat"
+    "species": "Cat",
+    "color": {
+      "brown": 30,
+      "green": 70
+    },
+  "bunny": {
+    "species": "Bunny",
+    "color": {
+      "brown": 30,
+      "green": 70
+      }
+    }
   }
 }
