@@ -2,22 +2,35 @@
   "dog": {
     "species": "Dog",
     "color": {
-      "brown": 30,
-      "green": 70
+      "brown": 10,
+      "gray": 40,
+      "gold": 50
     }
   },
   "cat": {
     "species": "Cat",
     "color": {
-      "brown": 30,
-      "green": 70
-    },
+      "brown": 35,
+      "gray": 25,
+      "white": 25,
+      "black": 15
+    }
+  },
   "bunny": {
     "species": "Bunny",
     "color": {
       "brown": 30,
       "green": 70
-      }
+    }
+  },
+  "hamster": {
+    "species": "Hamster",
+    "color": {
+      "brown": 15,
+      "gray": 25,
+      "gold": 35,
+      "white": 10,
+      "black": 15
     }
   }
 }
