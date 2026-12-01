@@ -14,6 +14,7 @@ class Animal:
         self.__sex = str(sex).capitalize()
         self.color = random.choices(list(animal["color"].keys()), weights=list(animal["color"].values()))
         self.__decease = []
+        self.position = [0, 0]
 
     @staticmethod
     def load_animal(animal):
