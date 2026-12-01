@@ -1,3 +1,6 @@
+import math
+
+
 class Player:
     def __init__(self, name: str = "Pablo", speed: int = 10, inventory_size: int = 3):
         self.name = str(name)
@@ -8,8 +11,13 @@ class Player:
             self.inventory.append("")
 
     def move(self, dx=0, dy=0):
-        self.position[0] += dx
-        self.position[1] += dy
+        if dx == 0 and dy == 0:
+            return
+        angle = math.atan2(dy, dx)
+        move_x = math.cos(angle) if dx != 0 else 0
+        move_y = math.sin(angle) if dy != 0 else 0
+        self.position[0] += move_x
+        self.position[1] += move_y
 
 
 if __name__ == '__main__':
