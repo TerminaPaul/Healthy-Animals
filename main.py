@@ -1,7 +1,6 @@
 import pygame
 
 import render
-import player
 import game
 
 
