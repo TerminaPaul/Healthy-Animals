@@ -1,6 +1,7 @@
 import json
 import os
 import random
+import decease
 
 
 class Animal:
@@ -13,7 +14,8 @@ class Animal:
             sex = random.choice(["Male", "Female"])
         self.__sex = str(sex).capitalize()
         self.color = random.choices(list(animal["color"].keys()), weights=list(animal["color"].values()))
-        self.__decease = []
+        self.__decease = decease.Decease
+        self.position = [0, 0]
 
     @staticmethod
     def load_animal(animal):

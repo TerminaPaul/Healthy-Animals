@@ -1,8 +1,10 @@
 {
   "decease1": {
-    "name": "1"
+    "name": "decease1",
+    "day" : "0"
   },
   "decease2": {
-    "name": "2"
+    "name": "decease2",
+    "day" : "0"
   }
 }
