@@ -4,6 +4,7 @@ import player
 class Game:
     def __init__(self, player_name="player_name"):
         self.player = player.Player(name=player_name)
+        self.animal = []
 
 
 if __name__ == '__main__':
