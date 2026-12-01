@@ -9,7 +9,8 @@ class Render:
     def render(self, game):
         self.screen.fill("White")
 
-        self.screen.blit(pygame.image.load("Assets/test.png"), (game.player.position[0], game.player.position[1]))
+        position = (int(game.player.position[0]), int(game.player.position[1]))
+        self.screen.blit(pygame.image.load("Assets/test.png"), position)
         pygame.display.flip()
 
 
