@@ -5,17 +5,17 @@ import decease
 
 
 class Animal:
-    def __init__(self, species: str, name: str, sex: str = "Male" or "Female"):
+    def __init__(self, species: str, name: str, sex: str = "Male" or "Female", position: tuple[int, int] = (0, 0)):
         animal = Animal.load_animal(species.lower())
         self.__id = id(animal)
-        self.__species = animal["species"]
+        self.species = animal["species"]
         self.name = str(name)
         if str(sex).lower() not in ("male", "female"):
             sex = random.choice(["Male", "Female"])
         self.__sex = str(sex).capitalize()
-        self.color = random.choices(list(animal["color"].keys()), weights=list(animal["color"].values()))
+        self.color = random.choices(list(animal["color"].keys()), weights=list(animal["color"].values()))[0]
         self.__decease = decease.Decease
-        self.position = [0, 0]
+        self.position = list(position)
 
     @staticmethod
     def load_animal(animal):

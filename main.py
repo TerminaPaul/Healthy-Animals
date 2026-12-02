@@ -9,7 +9,6 @@ class Main:
         self.running = True
         self.game = game.Game()
         self.render = render.Render()
-        print(vars(self.game.player))
 
     def event(self):
         for event in pygame.event.get():
