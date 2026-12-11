@@ -33,7 +33,7 @@ class Animal:
             f"{'Sex'.ljust(8)} : {self.__sex}\n"
             f"{'Color'.ljust(8)} : {self.color}\n"
             f"{'Decease'.ljust(8)} : {self.__decease}\n"
-            f"{'Position'.ljust(8)} : {self.position}\n"
+            f"{'Position'.ljust(8)} : x = {self.position[0]} y = {self.position[1]}\n"
         )
 
 
