@@ -25,9 +25,20 @@ class Animal:
                 animal = 'dog'
             return json.loads(species)[animal]
 
+    def __str__(self):
+        return (
+            f"{'Id'.ljust(8)} : {self.__id}\n"
+            f"{'Specie'.ljust(8)} : {self.species}\n"
+            f"{'Name'.ljust(8)} : {self.name}\n"
+            f"{'Sex'.ljust(8)} : {self.__sex}\n"
+            f"{'Color'.ljust(8)} : {self.color}\n"
+            f"{'Decease'.ljust(8)} : {self.__decease}\n"
+            f"{'Position'.ljust(8)} : {self.position}\n"
+        )
+
 
 if __name__ == '__main__':
     test_animal = Animal(name="Pablo", species="Dog", sex="Male")
-    print(vars(test_animal))
+    print(test_animal)
     test_animal2 = Animal(name="Michelle", species="Cat", sex="Female")
-    print(vars(test_animal2))
+    print(test_animal2)
