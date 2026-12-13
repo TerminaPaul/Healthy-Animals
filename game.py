@@ -9,4 +9,4 @@ class Game:
 
 if __name__ == '__main__':
     test_game = Game()
-    print(vars(test_game.player))
+    print(test_game.player)
