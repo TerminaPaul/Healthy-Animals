@@ -11,25 +11,31 @@ class Decease:
 
     @staticmethod
     def add_deceases(day: int):
-        decease = []
-        for nb_deceases in range(1, 2):
-            zerrz = []
-            for decease in list(Decease.load_decease()):
-                if int(Decease.load_decease()[decease]["day"]) <= day:
-                    zerrz += decease
-                print(zerrz)
-            random.choices(zerrz)
+        deceases = []
+        for decease in list(Decease.load_decease()):
+            if int(Decease.load_decease()[decease]["day"]) <= day:
+                deceases.append(decease)
+        random_deceases = []
 
-            decease.append(zerrz)
+        for nb_deceases in range(0, 2):
+            random_decease = random.choice(deceases)
+            random_deceases.append(random_decease)
+            deceases.remove(random_decease)
+        return random_deceases
 
     @staticmethod
     def load_decease():
         with open(os.sep.join(["data", "decease.json"])) as decease:
             return json.loads(decease.read())
 
+    def __str__(self):
+        return (
+            f"{'Name'.ljust(8)} : {self.name}\n"
+            f"{'Day'.ljust(8)} : {self.day}\n"
+        )
+
 
 if __name__ == '__main__':
     test_decease = Decease()
-    print(vars(test_decease))
 
     print(Decease.add_deceases(2))
