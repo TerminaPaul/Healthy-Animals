@@ -20,11 +20,18 @@ class Player:
         self.position[1] += move_y * self.__speed * dt
 
     def __str__(self):
+        items = f""
+        for n, item in enumerate(self.inventory):
+            if not item:
+                item = None
+            items += f"{item}\n"
+            if n != len(self.inventory):
+                items += f"{"".ljust(13)}"
         return (
             f"{'Name'.ljust(10)} : {self.name}\n"
-            f"{'Position'.ljust(10)} : x = {self.position[0]} y = {self.position[1]}\n"
+            f"{'Position'.ljust(10)} : x = {self.position[0]}\n{' '*12} y = {self.position[1]}\n"
             f"{'Speed'.ljust(10)} : {self.__speed}\n"
-            f"{'Inventory'.ljust(10)} : {self.inventory}\n"
+            f"{'Inventory'.ljust(10)} : {items}\n"
         )
 
 
