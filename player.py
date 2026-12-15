@@ -26,7 +26,7 @@ class Player:
                 item = None
             items += f"{item}\n"
             if n != len(self.inventory):
-                items += f"{"".ljust(13)}"
+                items += f"{''.ljust(13)}"
         return (
             f"{'Name'.ljust(10)} : {self.name}\n"
             f"{'Position'.ljust(10)} : x = {self.position[0]}\n{' '*12} y = {self.position[1]}\n"
