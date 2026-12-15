@@ -19,7 +19,11 @@ class Render:
 
     def render_player(self):
         position = (int(self.game.player.position[0] * self.scale), int(self.game.player.position[1] * self.scale))
-        self.screen.blit(pygame.image.load(os.path.join("Assets", "ralsei.png")).convert_alpha(), position)
+        self.screen.blit(pygame.transform.scale(pygame.image.load(os.path.join("Assets", "ralsei.png")).convert_alpha(),
+                                                (pygame.image.load(os.path.join("Assets", "ralsei.png"))
+                                                 .get_rect()[3] * self.scale,
+                                                 pygame.image.load(os.path.join("Assets", "ralsei.png"))
+                                                 .get_rect()[3] * self.scale)), position)
 
     def render_animal(self):
         for animal in self.game.animals:
